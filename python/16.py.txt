@@ -1,0 +1,9 @@
+cardno = "4455 1122 3344 5566"
+
+lastDigits = cardno[15::]
+
+four = '*' * 4 + ' '
+
+dispno = four * 3 + lastDigits
+
+print(dispno)
